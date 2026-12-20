@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Marvel Collection | Movieverse</title>
+
+    <link rel="stylesheet" href="../css_files/films.css">
+</head>
+
+<body data-collection="Marvel">
+    <section class="movie-hero">
+
+        <video class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline>
+
+            <source src="../movies/dune.mp4" type="video/mp4">
+
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="movie-label">MOVIE COLLECTION</p>
+
+            <h1>DUNE</h1>
+
+            <p class="hero-description">
+                A universe of heroes, stories, and unforgettable adventures.
+            </p>
+
+            <button class="watchlist-button"
+                    id="watchlistButton"
+                    type="button"
+                    aria-pressed="false">
+
+                <span class="watchlist-icon">＋</span>
+                <span class="watchlist-text">Add to Watchlist</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <main class="collection-page">
+
+        <section class="collection-intro">
+
+            <div class="collection-heading">
+
+                <div>
+                    <p class="section-label">THE DUNE UNIVERSE</p>
+                    <h2> DUNE Collection</h2>
+                </div>
+
+                <span class="movie-count">03 FILMS</span>
+
+            </div>
+
+            <p class="collection-description">
+                Beyond the vast deserts of Arrakis 
+                lies a universe shaped by power, prophecy,
+                 politics, and survival. Follow the journey
+                  of Paul Atreides as he navigates a 
+                  dangerous world where empires rise,
+                   destinies collide, and the future of 
+                   humanity hangs in the balance.
+            </p>
+
+        </section>
+
+        <section class="collection-movies">
+
+            <div class="movies-heading">
+
+                <div>
+                    <p class="section-label">THE COMPLETE COLLECTION</p>
+                    <h2>The Movies</h2>
+                </div>
+
+                <span class="release-order">RELEASE ORDER</span>
+
+            </div>
+
+
+            <div class="movie-grid">
+
+                <!-- 01 -->
+                <article class="movie-card">
+
+                    <div class="poster-wrap">
+                        <img src="../images/dune1.jpg"
+                             alt="dune movie poster">
+
+                        <div class="poster-overlay">
+                            <span>2021</span>
+                        </div>
+                    </div>
+
+                    <div class="poster-info">
+                        <h3>Dune</h3>
+                        <p>2021</p>
+                    </div>
+
+                </article>
+
+
+                <!-- 02 -->
+                <article class="movie-card">
+
+                    <div class="poster-wrap">
+                        <img src="../images/dune 2.jpg"
+                             alt="dune2 movie poster">
+
+                        <div class="poster-overlay">
+                            <span>2024</span>
+                        </div>
+                    </div>
+
+                    <div class="poster-info">
+                        <h3>Dune: Part Two</h3>
+                        <p>2024</p>
+                    </div>
+
+                </article>
+
+
+                <!-- 03 -->
+                <article class="movie-card">
+
+                    <div class="poster-wrap">
+                        <img src="../images/dune 3.jpg"
+                             alt="dune 3 movie poster">
+
+                        <div class="poster-overlay">
+                            <span>2026</span>
+                        </div>
+                    </div>
+
+                    <div class="poster-info">
+                        <h3>Dune: Part Three</h3>
+                        <p>2026</p>
+                    </div>
+
+                </article>
+
+
+            
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="collection-footer">
+            <span>MOVIEVERSE</span>
+            <p>Every story belongs to a universe.</p>
+        </footer>
+
+    </main>
+
+
+    <!-- WATCHLIST SCRIPT -->
+    <script>
+
+        const watchlistButton = document.getElementById("watchlistButton");
+        const collectionName = document.body.dataset.collection;
+
+        const watchlistKey = "movieverseWatchlist";
+
+        function getWatchlist() {
+            try {
+                return JSON.parse(localStorage.getItem(watchlistKey)) || [];
+            } catch {
+                return [];
+            }
+        }
+
+        function updateWatchlistButton() {
+
+            const watchlist = getWatchlist();
+            const isSaved = watchlist.includes(collectionName);
+
+            watchlistButton.classList.toggle("saved", isSaved);
+            watchlistButton.setAttribute("aria-pressed", isSaved);
+
+            if (isSaved) {
+                watchlistButton.querySelector(".watchlist-icon").textContent = "✓";
+                watchlistButton.querySelector(".watchlist-text").textContent =
+                    "In Watchlist";
+            } else {
+                watchlistButton.querySelector(".watchlist-icon").textContent = "＋";
+                watchlistButton.querySelector(".watchlist-text").textContent =
+                    "Add to Watchlist";
+            }
+        }
+
+        watchlistButton.addEventListener("click", function () {
+
+            let watchlist = getWatchlist();
+
+            if (watchlist.includes(collectionName)) {
+
+                watchlist = watchlist.filter(function (item) {
+                    return item !== collectionName;
+                });
+
+            } else {
+
+                watchlist.push(collectionName);
+
+            }
+
+            localStorage.setItem(watchlistKey, JSON.stringify(watchlist));
+
+            updateWatchlistButton();
+
+        });
+
+        updateWatchlistButton();
+
+    </script>
+
+</body>
+</html>
