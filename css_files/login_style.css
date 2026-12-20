@@ -132,9 +132,9 @@ body {
     cursor: pointer;
 } 
 .form-buttons {
-    display: flex; 
-    align-items: center; 
-    justify-items: center; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     gap: 20px;
 }
 .login-btn {
@@ -172,3 +172,140 @@ body {
     color: #d64a6c;
 } 
 
+/* Tablet */
+@media (max-width: 900px) {
+
+    .login-page {
+        padding: 60px 5%;
+        gap: 40px;
+    }
+
+    .login-intro,
+    .login-form {
+        width: 48%;
+    }
+
+    .login-intro h1 {
+        font-size: clamp(30px, 4vw, 42px);
+    }
+
+    .login-intro p {
+        font-size: 15px;
+    }
+
+    .login-form h2 {
+        font-size: 32px;
+        margin-bottom: 45px;
+    }
+
+    .input-group {
+        margin-bottom: 35px;
+    }
+
+    .terms {
+        margin-bottom: 35px;
+    }
+
+    .form-buttons {
+        gap: 14px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 650px) {
+
+    .login-page {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 65px 25px;
+        gap: 55px;
+    }
+
+    .login-intro,
+    .login-form {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .login-intro {
+        text-align: center;
+    }
+
+    .login-intro h1 {
+        font-size: 36px;
+        margin-bottom: 18px;
+    }
+
+    .login-intro p {
+        font-size: 15px;
+        margin: 0 auto;
+    }
+
+    .login-form h2 {
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+
+    .input-group {
+        margin-bottom: 35px;
+    }
+
+    .input-group input {
+        font-size: 16px;
+    }
+
+    .terms {
+        font-size: 13px;
+        gap: 9px;
+        margin-bottom: 35px;
+    }
+
+    .form-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .login-btn {
+        padding: 11px 22px;
+        font-size: 14px;
+    }
+
+    .singin-link {
+        font-size: 13px;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    .login-page {
+        padding: 50px 20px;
+        gap: 45px;
+    }
+
+    .login-intro h1 {
+        font-size: 30px;
+    }
+
+    .login-intro p {
+        font-size: 14px;
+    }
+
+    .login-form h2 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+
+    .form-buttons {
+        gap: 14px;
+    }
+
+    .login-btn {
+        padding: 10px 18px;
+    }
+}

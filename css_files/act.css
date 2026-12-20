@@ -521,4 +521,171 @@ button {
         gap: 20px;
     }
 
+} 
+
+
+/* ==============================
+   PEOPLE RESPONSIVE
+============================== */
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 0 20px;
+    }
+
+    .navbar {
+        gap: clamp(14px, 3vw, 28px);
+    }
+
+    .people-page {
+        width: calc(100% - 60px);
+    }
+
+    .person-card {
+        gap: 14px;
+    }
 }
+
+
+/* Mobile */
+@media (max-width: 650px) {
+
+    .header {
+        height: auto;
+        min-height: 70px;
+        padding: 0 10px;
+    }
+
+    .top-header {
+        min-height: 70px;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        gap: clamp(7px, 2.2vw, 13px);
+
+        padding: 18px 0;
+        white-space: nowrap;
+    }
+
+    .navbar a {
+        flex-shrink: 0;
+        font-size: clamp(8px, 2.3vw, 10px);
+        letter-spacing: 0;
+        gap: 4px;
+    }
+
+    .navbar a img {
+        width: 15px;
+        height: 15px;
+    }
+
+    .people-page {
+        width: calc(100% - 32px);
+    }
+
+    .people-intro {
+        padding: 60px 0 50px;
+    }
+
+    .people-intro h1 {
+        font-size: clamp(36px, 9vw, 43px);
+        letter-spacing: -1px;
+    }
+
+    .intro-description {
+        font-size: 14px;
+    }
+
+    .section-heading {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .people-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 13px;
+    }
+
+    .person-card {
+        min-height: 125px;
+        padding: 13px;
+        gap: 15px;
+    }
+
+    .person-card img {
+        width: 85px;
+        height: 105px;
+    }
+
+    .person-info h3 {
+        font-size: 15px;
+    }
+
+    .filmography-link {
+        margin-top: 13px;
+    }
+
+    .people-section {
+        padding-bottom: 65px;
+    }
+
+    .people-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    .header {
+        padding: 0 6px;
+    }
+
+    .navbar {
+        gap: 6px;
+    }
+
+    .navbar a {
+        font-size: 8px;
+        gap: 3px;
+    }
+
+    .navbar a img {
+        width: 13px;
+        height: 13px;
+    }
+
+    .people-page {
+        width: calc(100% - 26px);
+    }
+
+    .person-card {
+        gap: 11px;
+        padding: 10px;
+    }
+
+    .person-card img {
+        width: 75px;
+        height: 95px;
+    }
+}
+

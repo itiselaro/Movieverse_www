@@ -379,3 +379,241 @@ a {
 
     letter-spacing: 2px;
 }
+
+
+/* ==============================
+   GENRES RESPONSIVE
+============================== */
+
+/* Laptop */
+@media (max-width: 1100px) {
+
+    .genres-page {
+        width: 90%;
+    }
+
+    .genre-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-auto-rows: 240px;
+    }
+
+    .genre-info {
+        padding: 20px;
+    }
+
+    .genre-info h3 {
+        font-size: 26px;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 800px) {
+
+    .main-header {
+        height: 75px;
+        padding: 0 4%;
+    }
+
+    .navbar {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .genres-page {
+        width: 90%;
+    }
+
+    .genres-intro {
+        padding: 75px 0 55px;
+    }
+
+    .genres-intro h1 {
+        font-size: clamp(42px, 7vw, 65px);
+        letter-spacing: -2px;
+    }
+
+    .intro-description {
+        font-size: 14px;
+    }
+
+    .genre-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 230px;
+        gap: 14px;
+    }
+
+    .genre-info h3 {
+        font-size: 25px;
+    }
+
+    .genre-section,
+    .popular-section {
+        margin-bottom: 75px;
+    }
+
+    .popular-list a {
+        padding: 13px 17px;
+        gap: 13px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .main-header {
+        height: auto;
+        min-height: 70px;
+        padding: 15px 12px;
+    }
+
+    .navbar {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: clamp(8px, 2.5vw, 14px);
+    width: 100%;
+    white-space: nowrap;
+}
+
+.navbar a {
+    flex-shrink: 0;
+    font-size: clamp(8px, 2.2vw, 10px);
+}
+
+    .navbar a img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .genres-page {
+        width: calc(100% - 32px);
+    }
+
+    .genres-intro {
+        padding: 60px 0 45px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 18px;
+    }
+
+    .genres-intro h1 {
+        font-size: clamp(38px, 10vw, 55px);
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+    }
+
+    .intro-description {
+        margin-top: 18px;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .genre-section,
+    .popular-section {
+        margin-bottom: 60px;
+    }
+
+    .section-heading {
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .section-heading span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .genre-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 190px;
+        gap: 10px;
+    }
+
+    .genre-info {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .genre-number {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .genre-info h3 {
+        font-size: clamp(15px, 4vw, 21px);
+        letter-spacing: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .genre-info p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .genre-arrow {
+        display: none;
+    }
+
+    .popular-list {
+        gap: 9px;
+    }
+
+    .popular-list a {
+        padding: 11px 13px;
+        gap: 10px;
+        font-size: 11px;
+    }
+
+    .genres-footer {
+        padding: 25px 10px;
+        font-size: 9px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    .genres-page {
+        width: calc(100% - 24px);
+    }
+
+    .genre-grid {
+        grid-auto-rows: 165px;
+        gap: 8px;
+    }
+
+    .genre-info {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .genre-info h3 {
+        font-size: 15px;
+    }
+
+    .genre-info p {
+        font-size: 9px;
+    }
+
+    .popular-list a {
+        padding: 10px;
+        font-size: 10px;
+    }
+}
+
