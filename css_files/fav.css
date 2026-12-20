@@ -1158,45 +1158,31 @@ a {
 
 
 /* Mobile */
-@media (max-width: 650px) {
+@media (max-width: 600px) {
 
-    .header {
+    .main-header {
         height: auto;
         min-height: 70px;
-        padding: 0 10px;
-    }
-
-    .top-header {
-        min-height: 70px;
-        height: auto;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+        padding: 15px 12px;
     }
 
     .navbar {
-        display: flex;
-        flex-wrap: nowrap;
-        justify-content: center;
-        align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: clamp(8px, 2.5vw, 14px);
+    width: 100%;
+    white-space: nowrap;
+}
 
-        width: 100%;
-        gap: clamp(7px, 2.2vw, 13px);
-
-        padding: 18px 0;
-        white-space: nowrap;
-    }
-
-    .navbar a {
-        flex-shrink: 0;
-        font-size: clamp(8px, 2.3vw, 10px);
-        letter-spacing: 0;
-        gap: 4px;
-    }
+.navbar a {
+    flex-shrink: 0;
+    font-size: clamp(8px, 2.2vw, 10px);
+}
 
     .navbar a img {
-        width: 15px;
-        height: 15px;
+        width: 16px;
+        height: 16px;
     }
 
     .people-page {
